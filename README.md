@@ -4,7 +4,7 @@ Electronics calculators for students and hobbyists. Each calculator has its own 
 
 There is no backend: everything runs in the browser.
 
-**Live:** _add your Vercel link here_
+**Live:** https://ohmkit.vercel.app
 
 ![Home page](docs/screenshots/home.png)
 
